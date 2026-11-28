@@ -1,6 +1,6 @@
 # pose-feedback-calibration
 
-M17 source construction. Runtime unverified; no measured accuracy, calibrated probability, consent, privacy/security acceptance, or device result.
+M17 source construction. The development CLI runs (see below); no measured accuracy, calibrated probability, consent, privacy/security acceptance, or device result.
 
 Authoritative frozen plan: `../planning/promoted/PLAN-M17-v1.md` in the private outer shell. Coordination, private data and transcripts stay outside this product repository. Later direct owner authorization permits original source construction; human admission/rights/independence gates remain pending. Historical source predates G0; no retrospective pre-code admission is asserted.
 
@@ -12,9 +12,9 @@ A1 uses causal EMA/hysteresis, minimum cycle duration, observed return before 30
 
 A0v accepts an explicit development visibility-ranking threshold; it is not an OOF-selected policy or probability. The development CLI requires that explicit A0v threshold. The counter API without a policy reports `not_run`; calibrated A2 is not exposed by this CLI and remains unavailable until separately integrated valid calibration and operating-point evidence exist. No result is a form, medical, safety or coaching judgment.
 
-## Later authorized local development commands
+## Local development commands
 
-These commands have **not been run**. Dirty Mode permits source/static checks only. Do not execute until runtime validation is authorized and the Python environment is verified.
+On 2026-11-28 the first two commands below ran with the standard library only and exited 0: the scalar synthetic input produced one answered A1 count, and a generated development stream (seed 1000) produced nine answered A2-H events. The repository has no test suite yet, and no other command here has been run.
 
 ```powershell
 $env:PYTHONPATH = 'src'
